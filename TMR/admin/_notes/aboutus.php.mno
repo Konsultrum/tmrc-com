@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsaboutus" value="name:id;datatype:int,name:title;datatype:string,name:detail;datatype:blob" />
+</info>

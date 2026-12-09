@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsteam" value="name:id;datatype:int,name:name;datatype:string,name:detail;datatype:blob,name:photo;datatype:string" />
+</info>

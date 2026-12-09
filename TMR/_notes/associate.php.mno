@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsassosiate" value="name:id;datatype:int,name:firm;datatype:string,name:address;datatype:string,name:phone;datatype:string,name:fax;datatype:string,name:email;datatype:string" />
+	<infoitem key="UD_rsservicemenu" value="name:id;datatype:int,name:service;datatype:string" />
+</info>

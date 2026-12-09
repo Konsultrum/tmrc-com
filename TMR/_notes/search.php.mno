@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsnews" value="name:id;datatype:int,name:date;datatype:date,name:expdate;datatype:date,name:title;datatype:string,name:detail;datatype:blob" />
+	<infoitem key="UD_rsallservice" value="name:id;datatype:int,name:service;datatype:string" />
+	<infoitem key="UD_rstmrservices" value="name:id;datatype:int,name:service;datatype:string" />
+	<infoitem key="UD_rsservicemenu" value="name:id;datatype:int,name:service;datatype:string" />
+</info>

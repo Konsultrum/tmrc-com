@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsservicemenu" value="name:id;datatype:int,name:service;datatype:string" />
+	<infoitem key="UD_rsrnd" value="name:id;datatype:int,name:title;datatype:string,name:detail;datatype:blob" />
+</info>

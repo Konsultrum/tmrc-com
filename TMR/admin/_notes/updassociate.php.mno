@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsassociate" value="name:id;datatype:int,name:firm;datatype:string,name:address;datatype:blob,name:phone;datatype:string,name:fax;datatype:string,name:email;datatype:string" />
+</info>
